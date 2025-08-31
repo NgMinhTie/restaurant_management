@@ -1,0 +1,63 @@
+LIGHT -3 line 3
+bu-7
+LIGHT 8 line 4
+bu-7
+DOMAIN_EXPANSION line 9
+mx-2
+bu-7
+LIGHT 4 line 14
+jo--7
+hv-3
+zw--4
+fg--10
+es--10
+DOMAIN_EXPANSION line 20
+pm--7
+jo--7
+fg--10
+zw--4
+es--10
+DOMAIN_EXPANSION line 24
+LIGHT 5 line 28
+dy-8
+kj-4
+iq-8
+hv-3
+mt-2
+LIGHT -4 line 31
+dy-8
+mt-2
+hv-3
+iq-8
+kj-4
+DOMAIN_EXPANSION line 32
+DOMAIN_EXPANSION line 33
+LIGHT -6 line 34
+dy-8
+mt-2
+hv-3
+iq-8
+kj-4
+DOMAIN_EXPANSION line 43
+LIGHT 2 line 46
+dy-8
+kj-4
+iq-8
+hv-3
+mt-2
+DOMAIN_EXPANSION line 49
+DOMAIN_EXPANSION line 60
+LIGHT 0 line 62
+jl-9
+cv-2
+xz-3
+yu-5
+pv-6
+DOMAIN_EXPANSION line 63
+DOMAIN_EXPANSION line 70
+LIGHT 3 line 71
+dy-8
+kj-4
+iq-8
+hv-3
+mt-2

@@ -1,0 +1,25 @@
+LIGHT 7 line 9
+DOMAIN_EXPANSION line 13
+DOMAIN_EXPANSION line 17
+LIGHT -3 line 18
+eo--10
+gy--2
+DOMAIN_EXPANSION line 31
+pw--7
+iz--2
+gi--6
+pk--3
+ae--2
+vt--3
+cm--1
+yo--7
+DOMAIN_EXPANSION line 42
+vn--4
+LIGHT 6 line 47
+wb-2
+DOMAIN_EXPANSION line 52
+DOMAIN_EXPANSION line 59
+fc--6
+DOMAIN_EXPANSION line 65
+lk--7
+LIGHT 3 line 71

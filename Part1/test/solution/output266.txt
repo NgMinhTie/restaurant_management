@@ -1,0 +1,43 @@
+LIGHT -2 line 2
+LIGHT 9 line 3
+LIGHT -4 line 4
+LIGHT -3 line 6
+ri--7
+DOMAIN_EXPANSION line 7
+DOMAIN_EXPANSION line 11
+ts--8
+ri--7
+LIGHT -6 line 12
+zl-6
+oh-8
+DOMAIN_EXPANSION line 14
+DOMAIN_EXPANSION line 15
+LIGHT -4 line 17
+wb-2
+ny-7
+zl-6
+oh-8
+DOMAIN_EXPANSION line 20
+qs--7
+se--1
+LIGHT 6 line 22
+wb-2
+oh-8
+zl-6
+ny-7
+DOMAIN_EXPANSION line 35
+qc--7
+im--2
+DOMAIN_EXPANSION line 38
+DOMAIN_EXPANSION line 40
+DOMAIN_EXPANSION line 47
+oa--10
+hp--5
+DOMAIN_EXPANSION line 52
+LIGHT 0 line 56
+DOMAIN_EXPANSION line 61
+DOMAIN_EXPANSION line 65
+DOMAIN_EXPANSION line 66
+DOMAIN_EXPANSION line 69
+LIGHT -2 line 70
+LIGHT -7 line 71

@@ -1,0 +1,102 @@
+DOMAIN_EXPANSION line 3
+DOMAIN_EXPANSION line 10
+wq--1
+nq--8
+ol--6
+DOMAIN_EXPANSION line 12
+fj--7
+LIGHT -9 line 17
+bz-9
+mq--6
+nq-6
+po-2
+lz-6
+ov-3
+md-3
+ws-8
+DOMAIN_EXPANSION line 21
+jh--2
+mq--6
+LIGHT -10 line 29
+td-4
+mb--6
+li-3
+ax-4
+nq-6
+po-2
+lz-6
+ov-3
+md-3
+ws-8
+bz-9
+gg-1
+gl-6
+cl--6
+yx-4
+LIGHT 3 line 38
+td-4
+yx-4
+cl--6
+gl-6
+gg-1
+bz-9
+ws-8
+md-3
+ov-3
+lz-6
+po-2
+nq-6
+ax-4
+li-3
+mb--6
+DOMAIN_EXPANSION line 55
+ar--9
+xi--5
+qw--1
+up--8
+gt--8
+qy--1
+rn--7
+js--4
+mx--1
+cl--6
+mb--6
+LIGHT -10 line 57
+xg-9
+gg-1
+gl-6
+yx-4
+td-4
+li-3
+ax-4
+nq-6
+po-2
+lz-6
+ov-3
+md-3
+ws-8
+bz-9
+wa-3
+DOMAIN_EXPANSION line 59
+yb--1
+DOMAIN_EXPANSION line 61
+if--8
+DOMAIN_EXPANSION line 65
+cb--7
+ec--6
+LIGHT -5 line 71
+xg-9
+gg-1
+gl-6
+yx-4
+td-4
+li-3
+ax-4
+nq-6
+po-2
+lz-6
+ov-3
+md-3
+ws-8
+bz-9
+wa-3
